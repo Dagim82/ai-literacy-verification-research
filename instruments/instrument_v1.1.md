@@ -1,0 +1,206 @@
+# Research Questionnaire & Consent Form (v1.1)
+
+**Research Title:** The Relationship Between AI Literacy and University Students’ Verification of AI-Generated Academic Information  
+**Target Population:** Undergraduate Students at Addis Ababa University (AAU) who have used generative AI for academic purposes  
+**Format:** Structured Online Questionnaire (Google Forms)
+
+---
+
+## Informed Consent & Introduction
+
+Dear Participant,
+
+You are invited to participate in a research study conducted by undergraduate students in the Department of Information Systems at Addis Ababa University. The purpose of this study is to examine the relationship between university students’ AI literacy and how they verify AI-generated academic information.
+
+- **Voluntary Participation:** Your participation is completely voluntary. You may choose not to participate or withdraw at any time without penalty.
+- **Confidentiality:** No personally identifying information (such as your name, student ID, or email) will be collected. Your responses will be kept strictly confidential, stored securely, and reported only in aggregate form for academic purposes.
+- **Duration:** The questionnaire takes approximately 5–7 minutes to complete.
+
+**Consent Statement:**  
+By proceeding with this questionnaire, you confirm that you are an undergraduate student at Addis Ababa University, have used generative AI tools for academic purposes, and voluntarily agree to participate in this study.
+- [ ] I agree to participate and confirm that I am an AAU undergraduate student who has used generative AI for academic work.
+
+---
+
+## Section A: Demographic & Background Information
+
+1. **What is your gender?**
+   - [ ] Male
+   - [ ] Female
+
+2. **What is your age group?**
+   - [ ] 18–20
+   - [ ] 21–25
+   - [ ] 26–30
+   - [ ] Above 30
+   - [ ] Prefer not to say
+
+3. **What is your current year of study (undergraduate)?**
+   - [ ] First Year
+   - [ ] Second Year
+   - [ ] Third Year
+   - [ ] Fourth Year
+   - [ ] Fifth Year *(for 5-year programs)*
+
+4. **What is your academic department / specialization?**
+   - *(Short text response)*
+
+5. **How frequently do you use generative AI tools for academic purposes?**
+   - [ ] Never *(Note: Exclude from main analysis if respondent has never used AI)*
+   - [ ] Rarely
+   - [ ] Sometimes
+   - [ ] Often
+   - [ ] Very Often
+
+6. **Which generative AI tools have you used for academic purposes?** *(Select all that apply)*
+   - [ ] ChatGPT
+   - [ ] Google Gemini
+   - [ ] Microsoft Copilot
+   - [ ] Other (please specify): _______________
+   - [ ] I have not used AI tools *(Screening item: exit/exclude if selected)*
+
+---
+
+## Section B: AI Literacy Assessment
+
+**Instructions:** This section assesses your knowledge and understanding of AI. Read each question carefully and select the **one best answer**.
+
+### Subscale 1: AI Awareness
+1. **Which statement best describes generative artificial intelligence (AI)?**
+   - A. A system that always provides verified and accurate information
+   - B. A system that can generate new content such as text, images, or code
+   - C. A system that only stores information entered by users
+   - D. A system that works without using data or computational processes
+
+2. **Which of the following is a limitation of generative AI tools?**
+   - A. They cannot generate text
+   - B. They always provide information from official sources
+   - C. They may generate inaccurate or fabricated information
+   - D. They only respond to questions about mathematics
+
+3. **What does it mean when an AI tool produces a "hallucination"?**
+   - A. The AI tool refuses to answer a question
+   - B. The AI tool generates information that may be false or unsupported
+   - C. The AI tool displays information from a textbook
+   - D. The AI tool corrects every mistake automatically
+
+### Subscale 2: AI Usage
+4. **Which of the following is an appropriate academic use of generative AI?**
+   - A. Using AI to help explain a difficult concept and then checking the explanation
+   - B. Submitting all AI-generated content without reviewing it
+   - C. Using AI-generated references without checking whether they exist
+   - D. Allowing AI to make all academic decisions without human judgment
+
+5. **Which action is most likely to help an AI tool provide a relevant response?**
+   - A. Giving no information about the task
+   - B. Providing a clear prompt and relevant context
+   - C. Asking unrelated questions in the same prompt
+   - D. Using unclear instructions
+
+6. **When using AI-generated information in an academic assignment, students should:**
+   - A. Assume that all generated information is correct
+   - B. Use the information without understanding it
+   - C. Review the output and take responsibility for its academic use
+   - D. Avoid reading the original sources
+
+### Subscale 3: AI Evaluation
+7. **An AI tool provides a statistic for your research assignment. What is the most appropriate action?**
+   - A. Accept the statistic because it was generated by AI
+   - B. Check the statistic against a reliable independent source
+   - C. Copy the statistic immediately
+   - D. Ask another AI tool and accept its answer without checking
+
+8. **An AI tool provides a journal article reference. How can you determine whether the reference is genuine?**
+   - A. Check whether the reference looks professionally written
+   - B. Check whether the title, authors, and publication details can be found in a reliable academic database
+   - C. Assume the reference exists because the AI provided it
+   - D. Check only whether the journal name sounds familiar
+
+9. **Which source is generally most appropriate for verifying an academic claim?**
+   - A. An anonymous social media comment
+   - B. An unrelated personal blog
+   - C. A relevant peer-reviewed research article or authoritative academic source
+   - D. An unverified AI-generated answer
+
+### Subscale 4: AI Ethics
+10. **Which action demonstrates responsible use of AI when handling research participants' information?**
+    - A. Entering participants' names and private information into any AI tool
+    - B. Sharing confidential research data publicly
+    - C. Avoiding the disclosure of sensitive personal information to unauthorized AI tools
+    - D. Uploading all collected data without considering privacy
+
+11. **Why should students consider bias in AI-generated information?**
+    - A. AI-generated information is always neutral
+    - B. AI outputs may reflect biases present in the data or systems used
+    - C. Bias only occurs in human-written information
+    - D. AI tools cannot produce information about people
+
+12. **Which action best demonstrates academic responsibility when using AI-generated content?**
+    - A. Claiming all AI-generated work as one's own without following academic rules
+    - B. Using AI to create false references
+    - C. Following university guidelines for AI use and acknowledging assistance when required
+    - D. Avoiding the verification of AI-generated information
+
+---
+
+## Section C: Verification of AI-Generated Academic Information
+
+**Instructions:** The following statements concern how you verify information generated by AI tools for academic purposes. Please indicate how often you engage in each practice.
+
+**Scale:** `1 = Never` | `2 = Rarely` | `3 = Sometimes` | `4 = Often` | `5 = Always`
+
+| # | Statement | Never (1) | Rarely (2) | Sometimes (3) | Often (4) | Always (5) |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| 1 | I check AI-generated academic claims against independent sources. | ○ | ○ | ○ | ○ | ○ |
+| 2 | I compare AI-generated information with relevant academic articles, books, or other credible sources. | ○ | ○ | ○ | ○ | ○ |
+| 3 | I confirm whether references provided by AI tools actually exist. | ○ | ○ | ○ | ○ | ○ |
+| 4 | I check whether the authors, titles, and publication details of AI-generated references are correct. | ○ | ○ | ○ | ○ | ○ |
+| 5 | I use credible academic or institutional sources to verify AI-generated information. | ○ | ○ | ○ | ○ | ○ |
+| 6 | I look for supporting evidence when AI-generated information seems doubtful. | ○ | ○ | ○ | ○ | ○ |
+| 7 | I verify important facts before including AI-generated information in assignments or research work. | ○ | ○ | ○ | ○ | ○ |
+| 8 | I consult a lecturer or another knowledgeable person when I cannot determine whether AI-generated information is accurate. | ○ | ○ | ○ | ○ | ○ |
+
+---
+
+## Answer Key & Scoring Guide (For Researcher / JASP Use Only — Do Not Show to Participants)
+
+### Section B Scoring
+- **Coding:** `1` point for each correct answer, `0` points for incorrect answers.
+- **Subscale Scores:** 0–3 per dimension (`Awareness`, `Usage`, `Evaluation`, `Ethics`).
+- **Total AI Literacy Score:** 0–12 (sum of all 12 items).
+
+| Item | Dimension | Correct Answer |
+| :---: | :--- | :---: |
+| 1 | AI Awareness | **B** |
+| 2 | AI Awareness | **C** |
+| 3 | AI Awareness | **B** |
+| 4 | AI Usage | **A** |
+| 5 | AI Usage | **B** |
+| 6 | AI Usage | **C** |
+| 7 | AI Evaluation | **B** |
+| 8 | AI Evaluation | **B** |
+| 9 | AI Evaluation | **C** |
+| 10 | AI Ethics | **C** |
+| 11 | AI Ethics | **B** |
+| 12 | AI Ethics | **C** |
+
+### Section C Scoring
+- **Coding:** `Never = 1`, `Rarely = 2`, `Sometimes = 3`, `Often = 4`, `Always = 5`.
+- **Verification Score:** Mean of the 8 items (range 1.00–5.00) or total sum (range 8–40).
+
+---
+
+## Adapted Sources & References (APA 7th)
+
+- Hornberger, M., Bewersdorff, A., & Nerdel, C. (2023). What do university students know about artificial intelligence? Development and validation of an AI literacy test. *Computers and Education: Artificial Intelligence*, *5*, Article 100165. https://doi.org/10.1016/j.caeai.2023.100165
+- Hornberger, M., Bewersdorff, A., & Nerdel, C. (2025). A multinational assessment of AI literacy among university students in Germany, the UK, and the US. *Computers in Human Behavior: Artificial Humans*. https://www.sciencedirect.com/science/article/pii/S2949882125000167
+- Mansoor, H. M. H., Bawazir, A., Alsabri, M. A., Alharbi, A., & Okela, A. H. (2024). Artificial intelligence literacy among university students—a comparative transnational survey. *Frontiers in Communication*, *9*, Article 1478476. https://doi.org/10.3389/fcomm.2024.1478476
+
+---
+
+## Changelog (v1.0 → v1.1)
+- Moved original draft into `instruments/instrument_v1_draft.docx`.
+- Standardized section labels (`Section A`, `Section B`, `Section C`).
+- Removed *Postgraduate* option in Section A to align with the undergraduate-only target population in `proposal/Research_Design1.docx`, and added an explicit consent confirmation & AI-use eligibility check.
+- Fixed typos (`"concerning how you verify"`, `"Some times"`, `"AI-generated"`, stray punctuation).
+- Added the 12-item Answer Key and JASP scoring guide for researchers.
