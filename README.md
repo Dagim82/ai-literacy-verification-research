@@ -64,6 +64,31 @@ Organized in strict accordance with the course research project requirements:
 
 ---
 
+## 📄 Documents Added (December 5, 2026)
+
+| File | Folder | What it is for |
+| :--- | :--- | :--- |
+| `instrument_v2.md` | `instruments/` | The revised questionnaire and consent form (second version). It has background questions, 12 situation-based AI literacy questions, and 8 verification questions. |
+| `scoring_key_v2.md` | `instruments/` | How to score each answer and the plan for analysing the results. For researchers only; do not show it to participants. |
+| `pilot_change_log.md` | `pilot-study/` | The problems found in the first version (v1.1) of the questionnaire and the changes made in the second version. |
+| `data_collection_record.md` | `data/` | When and how the questionnaire was shared, who shared it, and how many responses came in. |
+
+> **Note:** `scoring_key_v2.md` should not be visible to participants. Keep this repository private until data collection ends.
+
+---
+
+## 📝 Change Record
+
+| Date | Change | Files |
+| :--- | :--- | :--- |
+| Dec 5, 2026 | Added the revised questionnaire (second version), made after the first version was tested | `instruments/instrument_v2.md` |
+| Dec 5, 2026 | Added the scoring key and analysis plan for the second version | `instruments/scoring_key_v2.md` |
+| Dec 5, 2026 | Added the pilot change log explaining what was changed and why | `pilot-study/pilot_change_log.md` |
+| Dec 5, 2026 | Added the data collection record for the first-version responses (Dec 4-5) | `data/data_collection_record.md` |
+| Dec 5, 2026 | Updated this README with the new documents and this change record | `README.md` |
+
+---
+
 ## 🛠️ Methodology & Software Tools
 - **Research Design:** Quantitative cross-sectional, correlational survey design
 - **Sample Size:** $N = 150$ undergraduate students (Cochran formula, 95% CI, $\pm 8\%$ margin of error)
