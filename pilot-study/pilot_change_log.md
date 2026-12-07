@@ -6,7 +6,6 @@ This log records the problems found in the v1.1 questionnaire and the changes ma
 | --- | --- | --- | --- |
 | 1 | Literacy items too easy (scores 11-12 of 12) and exam-like, one right answer per item | Replaced the 12 right/wrong items with 12 situation items, each with four options at basic, intermediate, advanced and expert level. | Done in `instruments/instrument_v2.md`; Google Form to be updated |
 | 2 | Literacy items on checking statistics, references and sources overlapped with Section part C | Section B now uses situation-based items.&#32; | Partly addressed |
-| 3 | Department was free text | Choices added (Information System, Computer Science, Statistics, Mathematics) plus an "Other" line | Done in document |
 
 **Section C (verification, 8 items):** unchanged.
 
