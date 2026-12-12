@@ -1,72 +1,49 @@
-Questionnaire and Data Collection Meeting
+**Research Planning Meeting**
 
-Meeting Date: 09/12/2026
+**Meeting Date:** 06/12/2026
 
-Attendees: Blen, Dagim, Dawit, Elilta, Meles
+**Attendees:** Blen, Dagim, Dawit, Elilta, Meles
 
-1\.	Meeting Objective
+1.  **Meeting Objective**
 
-To discuss the questionnaire structure, measurement of the research variables, participant selection, and the procedures for collecting survey responses.
+To establish the research topic, clarify the research direction, and discuss the initial tasks required to develop the research proposal.
 
-2\.	Discussion Points
+2.  **Discussion Points**
 
-	Reviewed the research objectives and their connection to the questionnaire.
+- Discussed the growing use of generative AI tools in university academic activities.
 
-	Discussed the three questionnaire sections: participant background information, AI literacy, and verification practices.
+- Identified the importance of students' ability to evaluate and verify AI-generated academic information.
 
-	Discussed adapting measurement items from previous research and the importance of proper citations.
+- Discussed the relationship between AI literacy and students' verification practices.
 
-	Reviewed the eligibility criteria for undergraduate students at Addis Ababa University who have used generative AI for academic purposes.
+- Identified undergraduate students at Addis Ababa University as the target population.
 
-	Discussed convenience sampling and the target of 150 complete responses.
+- Discussed possible research objectives, questions, and data collection methods.
 
-	Considered distributing the questionnaire online through Google Forms.
+- Considered a quantitative approach for examining the relationship between the two main research variables.
 
-	Discussed conducting a pilot study with 8–13 students before the main data collection.
+3.  **Decisions and Agreements**
 
-	Discussed whether to include a verification performance task or rely on self-reported verification practices.
+- Selected the research topic: *The Relationship Between AI Literacy and University Students’ Verification of AI-Generated Academic Information*.
 
-3\.	 Decisions and Agreements
+- Agreed to focus on undergraduate students at Addis Ababa University who have used generative AI for academic purposes.
 
-	Use a structured questionnaire to collect quantitative data.
+- Agreed to examine AI literacy and verification of AI-generated academic information.
 
-	Include background information, AI literacy, and verification practices in the questionnaire.
+- Agreed to develop a research proposal outlining the research problem, objectives, methodology, and data collection procedures.
 
-	Use the agreed eligibility criteria when recruiting participants.
+| **Activity** | **Responsible Member** | **Status** |
+|---|---|---|
+| Develop research objectives and questions | Meles | Completed |
+| Review relevant literature | Dawit | Completed |
+| Develop research methodology | Dagim | Completed |
+| Prepare the initial research proposal | Meles | completed |
+| Review and refine the research proposal | Blen | On progress |
+| Discuss questionnaire structure and data collection requirements | Elilta | On progress |
+| Review research documentation and organization | Dwait , Elilta | On progress |
 
-	Aim to collect 150 complete responses.
+4.  **Next Meeting**
 
-	Conduct a pilot study before the main survey.
+**Date:** To be confirmed.
 
-	Properly document adapted measurement sources and questionnaire revisions.
-
-	Clarify the measurement of verification before finalizing the questionnaire.
-
-4\.	Action Items
-
-Activity	Responsible Member	Status
-
-Prepare the questionnaire draft	Elilta 	Completed 
-
-Identify and review measurement scales	Meles 	Completed
-
-Review questionnaire questions	All 	Completed
-
-Set up the online questionnaire	Dawit	Completed
-
-Coordinate pilot testing	All 	Completed
-
-Organize participant recruitment and distribution	All 	Completed
-
-
-
-5\.	 Next Steps
-
-Finalize the questionnaire, incorporate necessary revisions, and prepare for the main data collection.
-
-Next Meeting:-  To be confirmed.
-
-
-
-
-
+**Purpose:** Review the research proposal, discuss the research methodology, and plan questionnaire development.
