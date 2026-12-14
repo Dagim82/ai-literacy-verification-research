@@ -8,7 +8,6 @@
 **College:** College of Natural and Computational Sciences  
 **Institution:** Addis Ababa University
 
----
 
 ## 1. Project Overview
 
@@ -137,6 +136,6 @@ The repository was created and the link was submitted on November 25, 2026. Pilo
 
 The final research report, presentation slides, and other project deliverables were prepared between December 13 and December 14, 2026.
 
----
+
 
 **End of Project Documentation**
