@@ -10,23 +10,23 @@
 ---
 
 ## 📌 Project Overview
-This repository documents the end-to-end execution, empirical data, analysis scripts, and deliverables for the academic research project: **"The Relationship Between AI Literacy and University Students’ Verification of AI-Generated Academic Information"**.
+This repository documents the end-to-end execution, empirical data, statistical analysis, and deliverables for the academic research project: **"The Relationship Between AI Literacy and University Students’ Verification of AI-Generated Academic Information"**.
 
-Generative artificial intelligence tools (such as ChatGPT) are increasingly integrated into undergraduate academic workflows for drafting, summarization, and literature searching. However, large language models frequently produce inaccurate content, fabrications, and hallucinated citations. This study examines the relationship between students' **AI literacy**—measured across four dimensions: **awareness, usage, evaluation, and ethics**—and their actual **verification behavior** regarding AI-generated academic information.
+Generative artificial intelligence tools (such as ChatGPT) are increasingly integrated into undergraduate academic workflows for drafting, summarization, and literature searching. However, large language models frequently produce inaccurate content, fabrications, and hallucinated citations. This study examines the relationship between students' **AI literacy**—measured across four dimensions: **awareness, usage, evaluation, and ethics**—and their **verification behavior** regarding AI-generated academic information.
 
-The study employs a quantitative, cross-sectional correlational survey design targeting undergraduate students at Addis Ababa University who use generative AI in their academic work.
+The study employs a quantitative, cross-sectional correlational survey design targeting undergraduate students at Addis Ababa University who have used generative AI in their academic work ($N = 152$ raw responses; **$N = 144$ valid responses** after excluding 8 non-consenting/ineligible responses).
 
 ---
 
 ## 👥 Group Members & Roles
 
-| No. | Full Name | Student ID | 
-| :--- | :--- | :--- | 
-| 1 | **Meles Dejene** | UGR/5052/17 | 
-| 2 | **Blen Tsegaye** | UGR/6274/17 | 
-| 3 | **Dagim Yeneneh** | UGR/0986/17 | 
-| 4 | **Dawit Nigussie** | UGR/4605/17 | 
-| 5 | **Elilta Workineh** | UGR/4170/17 | 
+| No. | Full Name | Student ID | Primary Roles & Contributions |
+| :--- | :--- | :--- | :--- |
+| 1 | **Meles Dejene** | UGR/5052/17 | Research design (`proposal/Research_Design1.docx`), meeting minutes (`meeting-notes/`), data cleaning & anonymization summary, and final coordination |
+| 2 | **Blen Tsegaye** | UGR/6274/17 | Analysis plan & results template (`analysis/Analysis_Plan.docx`), pilot testing, report writing, and presentation slides |
+| 3 | **Dagim Yeneneh** | UGR/0986/17 | Repository setup & `README.md`, instrument refinement (`v1.1`), Chapter 1 draft, APA 7th references (`references/references_apa7.md`), and submission declarations |
+| 4 | **Dawit Nigussie** | UGR/4605/17 | Google Form setup, questionnaire `v2`/`v3`, pilot change logs, data collection records, cleaned dataset, and JASP statistical analysis (`analysis/final_analysis.jasp`) |
+| 5 | **Elilta Workineh** | UGR/4170/17 | Initial questionnaire & informed consent draft (`instruments/instrument_v1_draft.docx`), pilot testing, participant recruitment, and report writing |
 
 ---
 
@@ -46,69 +46,68 @@ The study employs a quantitative, cross-sectional correlational survey design ta
 ---
 
 ## 📁 Repository Structure
-Organized in strict accordance with the course research project requirements:
 
 ```text
 /
-├── proposal/          # Approved research proposal and study design documentation
-├── instruments/       # Structured questionnaires, AI literacy tests, and verification scales
-├── pilot-study/       # Pilot testing datasets, reliability checks, and revision notes
-├── data/              # Cleaned, anonymized survey response data (CSV, Excel)
-├── analysis/          # Statistical analysis scripts, JASP files, outputs, and model logs
-├── report/            # Drafts and final research report (PDF)
-├── presentation/      # Defense presentation slides (PowerPoint / PDF)
-├── meeting-notes/     # Weekly group meeting minutes and sprint logs
-├── references/        # Literature sources, citation database (APA 7th edition)
-└── README.md          # Project overview, group information, and reproduction steps
+├── proposal/                          # Approved research design (Research_Design1.docx)
+├── instruments/                       # Questionnaire evolution (v1 draft, v1.1, v2, v3) & scoring keys
+├── pilot-study/                       # Pilot testing logs & revision history (pilot_change_log.md, pilot_change_log2.md)
+├── data/                              # Raw & cleaned anonymized datasets and collection logs
+│   ├── raw_Survey_response.xlsx       # Unmodified Google Forms export (N = 152)
+│   ├── Cleaned_survey_response.xlsx   # Cleaned & anonymized dataset for analysis (N = 144)
+│   ├── data_collection_record.md      # Collection log (v1.1, Dec 3–5)
+│   └── data_collection_record2.md     # Full collection log (v1.1, v2, v3; Dec 3–12)
+├── analysis/                          # JASP project, HTML export, analysis plan & summary tables
+│   ├── Analysis_Plan.docx             # Pre-analysis statistical plan
+│   ├── final_analysis.jasp            # Complete JASP analysis file
+│   ├── final_analysis.html            # Exported JASP statistical output
+│   └── Final_result_analysis.md       # Formatted results tables (Tables 1–2+)
+├── report/                            # Chapter drafts, cleaning summary & final report PDF
+├── presentation/                      # Defense presentation slides (PDF / PPTX)
+├── meeting-notes/                     # Group meeting minutes (01, 02, 03)
+├── references/                        # Compiled APA 7th master reference list (references_apa7.md)
+├── Group_Contribution_Statement.md    # Individual member contribution summary (≤ 1 page)
+├── AI_Usage_Declaration.md            # Generative AI usage & verification declaration
+└── README.md                          # Project overview, datasets, and reproduction steps
 ```
 
 ---
 
-## 📄 Documents Added (December 5, 2026)
-
-| File | Folder | What it is for |
-| :--- | :--- | :--- |
-| `instrument_v2.md` | `instruments/` | The revised questionnaire and consent form (second version). It has background questions, 12 situation-based AI literacy questions, and 8 verification questions. |
-| `scoring_key_v2.md` | `instruments/` | How to score each answer and the plan for analysing the results. For researchers only; do not show it to participants. |
-| `pilot_change_log.md` | `pilot-study/` | The problems found in the first version (v1.1) of the questionnaire and the changes made in the second version. |
-| `data_collection_record.md` | `data/` | When and how the questionnaire was shared, who shared it, and how many responses came in. |
-
-> **Note:** `scoring_key_v2.md` should not be visible to participants. Keep this repository private until data collection ends.
-
----
-
-## 📝 Change Record
-
-| Date | Change | Files |
-| :--- | :--- | :--- |
-| Dec 5, 2026 | Added the revised questionnaire (second version), made after the first version was tested | `instruments/instrument_v2.md` |
-| Dec 5, 2026 | Added the scoring key and analysis plan for the second version | `instruments/scoring_key_v2.md` |
-| Dec 5, 2026 | Added the pilot change log explaining what was changed and why | `pilot-study/pilot_change_log.md` |
-| Dec 5, 2026 | Added the data collection record for the first-version responses (Dec 4-5) | `data/data_collection_record.md` |
-| Dec 5, 2026 | Updated this README with the new documents and this change record | `README.md` |
-
----
-
-## 🛠️ Methodology & Software Tools
+## 🛠️ Methodology, Datasets & Software Tools
 - **Research Design:** Quantitative cross-sectional, correlational survey design
-- **Sample Size:** $N = 150$ undergraduate students (Cochran formula, 95% CI, $\pm 8\%$ margin of error)
-- **Data Collection:** Structured questionnaire evaluating background, AI literacy knowledge, and verification practices
-- **Statistical Software:** **JASP** (Cronbach’s alpha reliability, descriptive statistics, Pearson correlation, and multiple regression analysis)
-- **Reference Standard:** APA 7th Edition
+- **Datasets:**
+  - Raw export: `data/raw_Survey_response.xlsx` ($N = 152$ responses, collected Dec 8–12, 2026)
+  - Cleaned & anonymized dataset: `data/Cleaned_survey_response.xlsx` ($N = 144$ valid responses; 8 non-consenting/ineligible responses excluded)
+- **Data Collection:** Google Forms (anonymous, no personal identifiers collected)
+- **Statistical Software:** **JASP**
+  - **Download JASP:** [https://jasp-stats.org/download/](https://jasp-stats.org/download/)
+  - **JASP Documentation & Guides:** [https://jasp-stats.org/how-to-use-jasp/](https://jasp-stats.org/how-to-use-jasp/) and [https://jasp-stats.org/jasp-materials/](https://jasp-stats.org/jasp-materials/)
+- **Reference Standard:** APA 7th Edition (`references/references_apa7.md`)
 
 ---
 
-## 🔬 Reproducing the Analysis
-1. Clone this repository:
+## 🔬 Reproducing the Analysis in JASP
+
+1. **Download and install JASP:**
+   - Install JASP from [https://jasp-stats.org/download/](https://jasp-stats.org/download/).
+   - For interface help and statistical guides, refer to the official documentation at [https://jasp-stats.org/how-to-use-jasp/](https://jasp-stats.org/how-to-use-jasp/) and [https://jasp-stats.org/jasp-materials/](https://jasp-stats.org/jasp-materials/).
+2. **Clone this repository:**
    ```bash
    git clone https://github.com/Dagim82/ai-literacy-verification-research.git
    cd ai-literacy-verification-research
    ```
-2. Datasets and codebooks will be located in `/data`.
-3. Open the `.jasp` project files located in `/analysis` to inspect and reproduce statistical tests (correlations, ANOVA comparisons, and regression models).
+3. **Open the saved JASP analysis:**
+   - Launch JASP and open `analysis/final_analysis.jasp` (`File → Open → Computer`).
+   - This file contains the cleaned dataset (`N = 144`) along with all saved descriptive statistics, reliability checks, correlations, group comparisons, and regression models.
+4. **Alternative (from raw/cleaned spreadsheet):**
+   - Inspect `data/Cleaned_survey_response.xlsx` (or save as `.csv` to import into a new JASP project) and follow the scoring rules documented in `meeting-notes/03_Final_Data_and_Scoring_Meeting.md` and `analysis/Analysis_Plan.docx`.
+5. **View pre-exported outputs:**
+   - Open `analysis/final_analysis.html` in any web browser or view `analysis/Final_result_analysis.md`.
 
 ---
 
-## 🗓️ Key Project Deadlines
+## 🗓️ Project Milestones
 - **Repository Setup & Link Submission:** November 25, 2026
-- **Final Research Report & Deliverables:** December 13, 2026
+- **Pilot Testing (`v1.1` & `v2`):** December 3 – December 8, 2026
+- **Main Data Collection (`v3`):** December 8 – December 12, 2026
+- **Final Report & Deliverables:** December 13–14, 2026
